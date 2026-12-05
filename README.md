@@ -4,9 +4,10 @@ Open-source library for generating QR codes from text strings and byte arrays.
 
 The library is built for .NET Standard 2.0 and therefore runs on most modern .NET platforms (.NET Core, .NET Framework, Mono etc.) including .NET 6 on all platforms.
 
-It started as a C# port of [Project Nayuki's](https://www.nayuki.io/page/qr-code-generator-library) Java version.
+It started as a C# port of [Project Nayuki's](https://www.nayuki.io/page/qr-code-generator-library).
 Version 3 is a complete rewrite of the library, and it is more standard-compliant
 and about 10x faster than the original implementation.
+[QR Code Press](https://github.com/manuelbl/qr-code-press) is Java version of this library with similar speed and features.
 
 
 ## Features
